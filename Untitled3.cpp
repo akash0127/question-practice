@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int a;
+    cout <<"enter the digit:";
+    cin>>a;
+    if(a%4==0)
+    {
+        if(a%100==0 && a%400==0)
+        {
+            cout<<"leap year";
+
+        }
+        else
+        {
+            cout<<"not a leap yr";
+        }
+    }
+    else
+    {
+        cout<<"not a leap year";
+    }
+
+    return 0;
+}
